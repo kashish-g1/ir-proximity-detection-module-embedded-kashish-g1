@@ -22,11 +22,18 @@
  // Create variable to store sensor state
     int sensorState;
 
+/**
+ * @brief Initializes serial communication and configures IR sensor pin.
+ *
+ * Serial communication is started at 9600 baud rate.
+ * IR sensor pin is configured as INPUT.
+ */
 
 void setup() {
 
     // TODO 3:
     // Initialize Serial communication (9600 baud rate)
+    Serial.begin(9600);
 
     // TODO 4:
     // Configure IR pin as INPUT

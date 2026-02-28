@@ -37,22 +37,42 @@ void setup() {
 
     // TODO 4:
     // Configure IR pin as INPUT
+    pinMode(IR_PIN, INPUT);
 
     // TODO 5:
     // Print system initialization message
+    Serial.println("Obstacle Detection System Initialized");
 }
+
+/**
+ * @brief Continuously reads IR sensor and prints obstacle status.
+ *
+ * LOW  -> Obstacle detected
+ * HIGH -> No obstacle
+ */
 
 void loop() {
 
     // TODO 6:
     // Read digital value from IR sensor
+    sensorState = digitalRead(IR_PIN);
 
     // TODO 7:
     // If obstacle detected
     //     Print "Obstacle Detected"
     // Else
     //     Print "No Obstacle"
+    if (sensorState == LOW) {
+        Serial.println("Obstacle Detected");
+    }
+    else {
+        Serial.println("No Obstacle");
+    }
+
+
 
     // TODO 8:
     // Add small delay (200–500ms)
+    delay(300);
+
 }

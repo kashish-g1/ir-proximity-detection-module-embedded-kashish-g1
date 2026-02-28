@@ -2,12 +2,15 @@
 /**
  * @file main.cpp
  * @brief Embedded Obstacle Detection System using IR Sensor
- * @author YOUR_NAME
- * @date YYYY-MM-DD
+ * @author Kashish Gupta
+ * @date 2026-02-28
  *
  * @details
  * Reads digital input from IR sensor
  * and detects obstacle presence.
+ *  When an obstacle is detected, the sensor outputs LOW.
+ * The system displays obstacle status on the Serial Monitor.
+
  */
 
  // TODO 1:

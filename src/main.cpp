@@ -20,6 +20,8 @@
 
  // TODO 2:
  // Create variable to store sensor state
+    int sensorState;
+
 
 void setup() {
 
